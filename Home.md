@@ -12,3 +12,6 @@
 ## STM32L476
 * http://www.st.com/st-web-ui/static/active/en/resource/technical/document/data_brief/DM00159343.pdf
 * http://www.st.com/web/en/catalog/mmc/FM141/SC1169/SS1580?sc=stm32l4
+
+## Tools
+* http://www.sengpielaudio.com/calculator-paralresist.htm
